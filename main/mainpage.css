@@ -1,0 +1,171 @@
+#top-right {
+    color: #eee;
+    position: fixed;
+    right: 40px;
+    height: 40px;
+    top: 0px;
+}
+
+#wrapper {
+        max-width: 900px;
+        top: 100px;
+        margin-left: auto;
+        margin-right: auto;
+        position: relative;
+    }
+
+#widewrapper {
+        max-width: 1100px;
+        top: 100px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-bottom: 0 auto;
+        position: relative;
+}
+
+#title {
+    font-size: 40px;
+    font-style: bold;
+    color: #eee;
+}    
+
+#maintitle {
+    font-size: 60px;
+    font-style: bold;
+    color: #eee;
+}    
+
+a { text-decoration: none; 
+color: #eee;}
+nav a: {color: #000;}
+nav a:hover:active:visited {color: #eee;
+            opacity: 0.8;}
+
+
+.webpage {
+    font-family: Arial, Helvetica, sans-serif;
+    position: relative;
+    margin: 0%;
+    background-image: url('/main/oflight.pozadie.png');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+.portfolio-page {
+    font-family: Arial, Helvetica, sans-serif;
+    position: relative;
+    margin: 0%;
+/*     background-image: url('portfolio/VOGUE-LenkaVallova.jpg'); */
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+/* .bottom {
+    position: absolute;
+    text-align: right;
+    bottom: 0px;
+    padding-left: 10px;
+} */
+
+.vertical-rl { 
+    writing-mode: vertical-rl; 
+    text-align: right;
+    width: 20px;
+    height: 250px;
+    position: fixed;
+    padding: 0px;
+    font-size: 1rem;
+    right: 20px;
+    bottom: 30px;
+}
+
+.text {
+    position: absolute;
+    width: 100%;
+    bottom: 60px;
+   /*  margin-left: 40px;
+    margin-right: 40px; */
+    font-size: 1rem;
+    text-align: justify;  
+} 
+}
+
+.socials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.socials a {
+    display: inline;
+    text-align: center;
+    padding: 15px;
+    transition: all 0.4s ease;
+    color: #eee;
+    font size: 10rem;
+}
+
+.socials a:hover {color: #eee;
+            opacity: 0.8;
+}
+
+a { text-decoration: none; }*/
+
+
+html {
+    scroll-behavior: smooth;
+    letter-spacing: 1.50px;
+    font-size: 1rem;
+    height: 100%;
+    width: 100%;
+    margin: 0%;
+    color: #eee;
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;}
+
+body {  
+   
+}
+
+p { color: #eee;
+    margin-left: 60px;
+    margin-right: 60px;
+    text-align: justify;
+    font-weight: bold;
+}
+
+h1 { font-size: 1rem;
+    padding: 10px;
+}
+
+h2 {
+    font-size: 4rem;
+}
+
+header {
+    position: absolute;
+    text-align: right;
+    right: 40px;
+}
+
+
+main {
+    font-weight: bold;
+    color: #eee;
+}
+
+/* footer {
+    position: absolute;
+    bottom: 30px;
+    right: 10px;
+    font-weight: bold;
+} */
+
+ol {
+    color: #eee;
+}
+
+
